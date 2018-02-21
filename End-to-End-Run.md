@@ -13,6 +13,8 @@
 
 # Running FUSE
 * `./bin/fuse.exe /glade/p/work/manab/ff/islandpark/fm_902_us.txt islandpark 123 run_def`
+    * 2nd CL arg: `dom_id`. This dictates which `input_info` file it looks for inside `/settings/`. For example, this will look for islandpark_input_info.txt`
+
 
 # Notes
 * Convoluted mess
