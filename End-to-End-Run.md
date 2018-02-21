@@ -18,5 +18,8 @@
 * Convoluted mess
 * Here, `123` dictates what decision file FUSE looks for. i.e. `/glade/p/work/manab/ff/islandpark/settings/fuse_zDecisions_003.txt`
 
+# Milestones
+* 100 ensembles (1970-2016) readied with all necessary concatenation and files
+
 # To-do
 * Automated Elevation data insertion.
