@@ -23,4 +23,5 @@
 
 # To-do
 - [ ] Automated Elevation data insertion.
+- [ ] Automated script for creating and submitting FUSE Cheyenne jobs
 - [ ] Double check all units
