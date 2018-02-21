@@ -9,3 +9,4 @@
 
 # Forcing manipulation
 * Move time series data created above to Cheyenne: `scp -r /d3/msaharia/ffreq/forcinggeneration/islandpark/* manab@cheyenne.ucar.edu:/glade/p/work/manab/ff/islandpark/input/`
+* Insert PET for all forcing files: `/glade/p/work/manab/ff/aasi/hydrometEnsGen.py`
