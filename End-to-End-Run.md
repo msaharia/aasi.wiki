@@ -11,6 +11,7 @@
 * Move time series data created above to Cheyenne: `scp -r /d3/msaharia/ffreq/forcinggeneration/islandpark/* manab@cheyenne.ucar.edu:/glade/p/work/manab/ff/islandpark/rawinput/`
 * Concatenates by time for each ensemble, inserts PET in each ensemble, and writes out final input files: `/d3/msaharia/ffreq/aasi/convert4fuse.ipynb`
 
-
+# Running FUSE
+* `./bin/fuse.exe /glade/p/work/manab/ff/islandpark/fm_902_us.txt islandpark 902 run_def`
 # To-do
 * Automated Elevation data insertion.
