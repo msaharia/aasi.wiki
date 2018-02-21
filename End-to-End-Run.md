@@ -22,4 +22,5 @@
 * 100 ensembles (1970-2016) ready with all necessary concatenation and files
 
 # To-do
-* Automated Elevation data insertion.
+[ ] Automated Elevation data insertion.
+[ ] Double check all units
