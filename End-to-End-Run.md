@@ -5,3 +5,7 @@
 * Create a time series file using this `mapping file`
     * Go to `/d3/msaharia/ffreq/forcinggeneration` 
     * `python2.7 poly2poly.map_timeseries.py ../islandpark.nc /d3/hydrofcst/overtheloop/data/forcing/retro/forc_nc/PNW/ens_forc.PNW.0625.1980-1989.051.nc ../testme.nc`
+* Create time series polygon files for all 100 ensembles: `/d3/msaharia/ffreq/aasi/hydrometEnsGen.py`
+
+# Forcing manipulation
+* Move time series data created above to Cheyenne: `scp -r /d3/msaharia/ffreq/forcinggeneration/islandpark/* manab@cheyenne.ucar.edu:/glade/p/work/manab/ff/islandpark/input/`
