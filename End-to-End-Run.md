@@ -9,4 +9,8 @@
 
 # Forcing manipulation
 * Move time series data created above to Cheyenne: `scp -r /d3/msaharia/ffreq/forcinggeneration/islandpark/* manab@cheyenne.ucar.edu:/glade/p/work/manab/ff/islandpark/rawinput/`
-* Insert PET for all forcing files: `/glade/p/work/manab/ff/aasi/hydrometEnsGen.py`
+* Concatenates by time for each ensemble, inserts PET in each ensemble, and writes out final input files: `/d3/msaharia/ffreq/aasi/convert4fuse.ipynb`
+
+
+# To-do
+* Automated Elevation data insertion.
