@@ -18,6 +18,7 @@
 * Things I will need templates for automated runs:
     * Main config file with TIME insertions
     * Creating `x_input_info.txt` in settings file with forcing file name insertion and filename change
+* Works: `./bin/fuse.exe /glade/p/work/manab/ff/islandpark/fm_template.txt islandpark 001 run_def`
 
 
 
