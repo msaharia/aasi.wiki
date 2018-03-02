@@ -27,9 +27,9 @@
 * Here, `123` dictates what decision file FUSE looks for. i.e. `/glade/p/work/manab/ff/islandpark/settings/fuse_zDecisions_003.txt`. I think it just ignores the `'fuse_zDecisions_902.txt'        ! M_DECISIONS = definition of model decisions` in the main config file
 
 # Milestones
-* 100 ensembles (1970-2016) ready with all necessary concatenation and files
+* 100 flow ensembles (1970-2016) ready with all necessary concatenation and files
 
 # To-do
 - [ ] Automated Elevation data insertion.
-- [ ] Automated script for creating and submitting FUSE Cheyenne jobs
+- [x] Automated script for creating and submitting FUSE Cheyenne jobs
 - [ ] Double check all units
