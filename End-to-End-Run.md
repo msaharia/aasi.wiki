@@ -11,6 +11,9 @@
 * Move time series data created above to Cheyenne: `scp -r /d3/msaharia/ffreq/forcinggeneration/islandpark/* manab@cheyenne.ucar.edu:/glade/p/work/manab/ff/islandpark/rawinput/`
 * Concatenates by time for each ensemble, inserts PET in each ensemble, and writes out final input files: `/d3/msaharia/ffreq/aasi/convert4fuse.ipynb`
 
+# Elevation bands
+* Temporarily use this: `https://github.com/msaharia/aasi/blob/master/temporaryCopyElevBanFile.py` 
+
 # Running FUSE
 * `./bin/fuse.exe /glade/p/work/manab/ff/islandpark/fm_902_us.txt islandpark 123 run_def`
     * 2nd CLI arg: `dom_id`. This dictates which `input_info` file it looks for inside `/settings/`. For example, this will look for `islandpark_input_info.txt`
@@ -19,7 +22,7 @@
     * Main config file with TIME insertions
     * Creating `x_input_info.txt` in settings file with forcing file name insertion and filename change
 * Works: `./bin/fuse.exe /glade/p/work/manab/ff/islandpark/fm_template.txt islandpark 001 run_def`
-* Run 100 ensembles using: `https://github.com/msaharia/aasi/blob/master/temporaryCopyElevBanFile.py` and then `https://github.com/msaharia/aasi/blob/master/cheyenneJobs.ipynb`
+* Run 100 ensembles using: and then `https://github.com/msaharia/aasi/blob/master/cheyenneJobs.ipynb`
 
 
 # Notes
