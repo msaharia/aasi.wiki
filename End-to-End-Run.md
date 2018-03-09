@@ -23,7 +23,7 @@
     * Creating `x_input_info.txt` in settings file with forcing file name insertion and filename change
 * Works: `./bin/fuse.exe /glade/p/work/manab/ff/islandpark/fm_template.txt islandpark 001 run_def`
 * Run 100 ensembles using: and then `https://github.com/msaharia/aasi/blob/master/cheyenneJobs.ipynb`
-
+* ./submitalljobs.sh (for now)
 
 # Notes
 * Convoluted mess
