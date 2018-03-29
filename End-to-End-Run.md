@@ -25,6 +25,11 @@
 * Run 100 ensembles using: and then `https://github.com/msaharia/aasi/blob/master/cheyenneJobs.ipynb`
 * ./submitalljobs.sh (for now)
 
+# Calibration for 1 ensemble
+* `/glade/p/work/manab/ff/fuse/bin/fuse.exe /glade/p/work/manab/ff/islandpark/fm_template_workingbkp.txt 001 001 calib_sce`
+
+
+
 # Notes
 * Convoluted mess
 * Here, `123` dictates what decision file FUSE looks for. i.e. `/glade/p/work/manab/ff/islandpark/settings/fuse_zDecisions_003.txt`. I think it just ignores the `'fuse_zDecisions_902.txt'        ! M_DECISIONS = definition of model decisions` in the main config file
