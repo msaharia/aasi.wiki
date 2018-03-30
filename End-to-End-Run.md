@@ -36,8 +36,9 @@
 
 # Milestones
 * 100 flow ensembles (1970-2016) ready with all necessary concatenation and files
+* Baseline uncalibrated and calibrated model output completed for 1 ensemble
 
 # To-do
-- [ ] Automated Elevation data insertion.
+- [x] Automated Elevation data insertion.
 - [x] Automated script for creating and submitting FUSE Cheyenne jobs
 - [x] Double check all units
