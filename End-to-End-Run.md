@@ -1,3 +1,4 @@
+# `source activate ff` for flood frequency conda environment
 # Forcing generation
 * Create a mapping file
     * Go to `/d3/msaharia/ffreq/forcinggeneration` in Hydro-c1 server
