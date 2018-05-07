@@ -34,12 +34,10 @@
 * Run 100 ensembles using: and then `https://github.com/msaharia/aasi/blob/master/cheyenneJobs.ipynb`
 * ./submitalljobs.sh (for now)
 
-# Calibration for 1 ensemble
-* `/glade/p/work/manab/ff/fuse/bin/fuse.exe /glade/p/work/manab/ff/islandpark/fm_template_workingbkp.txt 001 001 calib_sce`
-
 # Calibration
 * Moved `namelists` to setup
 * Change `/glade/p/work/manab/ff/islandpark/settings/namelist.fuse_calib_control`. Replace by `KGE, NSE, RMSE`
+* /glade/p/work/manab/ff/newfuse/fuse/bin/fuse.exe /glade/p/work/manab/ff/islandpark/fm_prms.txt 001 001 calib_sce (For 1 ensemble)
 
 # Notes
 * Convoluted mess
