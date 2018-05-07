@@ -41,6 +41,7 @@
 # Notes
 * Convoluted mess
 * Here, `123` dictates what decision file FUSE looks for. i.e. `/glade/p/work/manab/ff/islandpark/settings/fuse_zDecisions_003.txt`. I think it just ignores the `'fuse_zDecisions_902.txt'        ! M_DECISIONS = definition of model decisions` in the main config file
+* The new setup from Andy Newman is kept in `fusenew`
 
 # Milestones
 * 100 flow ensembles (1970-2016) ready with all necessary concatenation and files
