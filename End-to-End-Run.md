@@ -36,7 +36,8 @@
 # Calibration for 1 ensemble
 * `/glade/p/work/manab/ff/fuse/bin/fuse.exe /glade/p/work/manab/ff/islandpark/fm_template_workingbkp.txt 001 001 calib_sce`
 
-
+# Calibration
+* Moved `namelists` to setup
 
 # Notes
 * Convoluted mess
