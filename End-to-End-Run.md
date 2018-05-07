@@ -1,4 +1,8 @@
 # `source activate ff` for flood frequency conda environment
+# Prepare FUSE
+* Compile SCE: `ifort -O2 -c -fixed sce_16plus.f`
+* `make`
+
 # Forcing generation
 * Create a mapping file
     * Go to `/d3/msaharia/ffreq/forcinggeneration` in Hydro-c1 server
