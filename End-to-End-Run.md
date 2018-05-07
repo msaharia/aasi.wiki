@@ -3,6 +3,7 @@
 
 # Prepare FUSE
 * Compile SCE: `ifort -O2 -c -fixed sce_16plus.f`
+* `mkdir bin`
 * `make`
 
 # Forcing generation
