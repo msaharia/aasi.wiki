@@ -39,6 +39,7 @@
 
 # Calibration
 * Moved `namelists` to setup
+* Change `/glade/p/work/manab/ff/islandpark/settings/namelist.fuse_calib_control`
 
 # Notes
 * Convoluted mess
