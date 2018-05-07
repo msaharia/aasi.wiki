@@ -39,7 +39,7 @@
 
 # Calibration
 * Moved `namelists` to setup
-* Change `/glade/p/work/manab/ff/islandpark/settings/namelist.fuse_calib_control`
+* Change `/glade/p/work/manab/ff/islandpark/settings/namelist.fuse_calib_control`. Replace by `KGE, NSE, RMSE`
 
 # Notes
 * Convoluted mess
