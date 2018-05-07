@@ -1,4 +1,6 @@
-# `source activate ff` for flood frequency conda environment
+`source activate ff` for flood frequency conda environment
+***
+
 # Prepare FUSE
 * Compile SCE: `ifort -O2 -c -fixed sce_16plus.f`
 * `make`
