@@ -20,7 +20,7 @@
 * Concatenates by time for each ensemble, inserts PET in each ensemble, and writes out final input files: `/d3/msaharia/ffreq/aasi/convert4fuse.ipynb`
 
 # Elevation bands
-* ~~Temporarily use this: `https://github.com/msaharia/aasi/blob/master/temporaryCopyElevBanFile.py` ~~
+* <del>Temporarily use this: `https://github.com/msaharia/aasi/blob/master/temporaryCopyElevBanFile.py` </del>
 
 # Running FUSE
 * `./bin/fuse.exe /glade/p/work/manab/ff/islandpark/fm_902_us.txt islandpark 123 run_def`
