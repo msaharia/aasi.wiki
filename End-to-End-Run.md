@@ -37,7 +37,8 @@
 # Calibration
 * Moved `namelists` to setup
 * Change `/glade/p/work/manab/ff/islandpark/settings/namelist.fuse_calib_control`. Replace by `KGE, NSE, RMSE`
-* /glade/p/work/manab/ff/newfuse/fuse/bin/fuse.exe /glade/p/work/manab/ff/islandpark/fm_prms.txt 001 001 calib_sce (For 1 ensemble)
+* /glade/p/work/manab/ff/newfuse/fuse/bin/fuse.exe /glade/p/work/manab/ff/islandpark/fm_prms.txt 001 xyx calib_sce (For 1 ensemble)
+* Here `xyx = 111(prms), 222(hechms), 333(vic), 444(sacsma)`. Different decision files have been created.
 
 # Notes
 * Convoluted mess
