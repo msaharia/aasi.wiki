@@ -52,3 +52,4 @@
 - [x] Automated Elevation data insertion.
 - [x] Automated script for creating and submitting FUSE Cheyenne jobs
 - [x] Double check all units
+- [ ] Put all negative PET to zero in the input preparation script
