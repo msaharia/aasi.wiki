@@ -39,7 +39,7 @@
 * Change `/glade/p/work/manab/ff/islandpark/settings/namelist.fuse_calib_control`. Replace by `KGE, NSE, RMSE`
 * /glade/p/work/manab/ff/newfuse/fuse/bin/fuse.exe /glade/p/work/manab/ff/islandpark/fm_prms.txt 001 xyx calib_sce (For 1 ensemble)
 * Here `xyx = 111(prms), 222(hechms), 333(vic), 444(sacsma)`. Different decision files have been created.
-* `/glade/p/work/manab/ff/islandpark/pbscalib.sh` - Calibrates for 1 ensemble for 3 metrics - KGE, NSE, RMSE
+* `/glade/p/work/manab/ff/islandpark/pbscalib.sh` - Calibrates for 1 ensemble for 3 metrics - KGE, RMSE
 
 # Notes
 * Convoluted mess
